@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"> <!-- link to css file-->
+</head>
+<body>
+        <header>
+            <nav class="container navbar">
+                <h1 class="logo"> <a href="#">WELL COME TO PRIVATE LOCATION  RESTAURANT</a> </h1>
+                <ul class="nav">
+                    <li> <a href="#"> Home </a></li>
+                    <li> <a href="#"> About </a></li>
+                    <li> <a href="#"> Our Services </a>
+                    <li> <a href="#"> Contact </a></li>
+                    
+                </ul>
+            </nav>
+        </header>
+
+        <section>
+            <h1 class="intro"> Please Fill out the form </h1>
+            <form>
+                <div>
+                <label> First Name </label>
+                <input type="text" name="First-Name">
+                </div>
+
+                <div>
+                <label> Last Name </label>
+                <input type="text" name="Last-Name">
+                </div>
+
+                <div>
+                <label> Email </label>
+                <input type="email" name="Email">
+                </div>
+
+                <div>
+                <label> Password </label>
+                <input type="password" name="Password">
+                </div>
+
+                <div>
+                <label> Confirm Password </label>
+                <input type="password" name="Confirm-Password">
+                </div>
+                
+                <input type="submit" value="submit"class="btn">
+
+            </form>
+
+            <p> Already have an account? <a href="login.html" id="login-link"> Login</a></p>
+
+        </section>
+</body>
+</html>
+    <div class="container">
+      <section class="menu">
+        <!-- title -->
+        <div class="title">
+          <h2>My Restaurant Menu</h2>
+        </div>
+        <!-- filter buttons-->
+        <div class="btn-container">
+          <button class="btn btn-outline-dark btn-item" data-id="All">ALL</button>
+          <button class="btn btn-outline-dark btn-item" data-id="APPETIZERS">APPETIZERS</button>
+          <button class="btn btn-outline-dark btn-item" data-id="STEAKS">STEAK CUTS</button>
+          <button class="btn btn-outline-dark btn-item" data-id="SEAFOOD">SEAFOOD</button>
+          <button class="btn btn-outline-dark btn-item" data-id="SALADS">SALADS AND SOUPS</button>
+          <button class="btn btn-outline-dark btn-item" data-id="DESSERTS">DESSERTS</button>
+        </div>
+        <!-- menu items -->
+
+              <div class="menu-items col-lg-6 col-sm-12">
+                <img src="killer maryland crabcakes.jpg" alt="Maryland crabcake dinner" class="photo">
+                <div class="menu-info">
+                  <div class="menu-title">
+                    <h4>Maryland Crab Cake Dinner</h4>
+                    <h4 class="price">R40.00</h4>
+                  </div>
+                  <div class="menu-text">Old bay seasoning, lump crab meat, dijon mustard.</div>
+                </div>
+              </div>
+
+              <div class="menu-items col-lg-6 col-sm-12">
+                <img src="grilled lobster.jpg" alt="grilled lobster" class="photo">
+                <div class="menu-info">
+                  <div class="menu-title">
+                    <h4>grilled lobster</h4>
+                    <h4 class="price">R60.00</h4>
+                  </div>
+                  <div class="menu-text">Live maine lobster, butter, sea salt, lemon.</div>
+                </div>
+              </div>
+
+              <div class="menu-items col-lg-6 col-sm-12">
+                <img src="sea food.jpg" alt="sea food" class="photo">
+                <div class="menu-info">
+                  <div class="menu-title">
+                    <h4>sea food</h4>
+                    <h4 class="price">R250</h4>
+                  </div>
+                  <div class="menu-text">Additional ingredients include tomatoes, eggs, cheese, slivered almonds, walnuts and/or fresh or dried berries, such as cranberry, or strawberry.</div>
+                </div>
+              </div>
+
+              <div class="menu-items col-lg-6 col-sm-12">
+                <img src="caprese salad.jpg" alt="Caprese salad" class="photo">
+                <div class="menu-info">
+                  <div class="menu-title">
+                    <h4>Caprese Salad</h4>
+                    <h4 class="price">R150.50</h4>
+                  </div>
+                  <div class="menu-text">An Italian salad, made of sliced fresh mozzarella, tomatoes, and sweet basil, seasoned with salt, and olive oil.</div>
+                </div>
+              </div>
+
+              <div class="menu-items col-lg-6 col-sm-12">
+                <img src="apple crisp.jpg" alt="apple crisp" class="photo">
+                <div class="menu-info">
+                  <div class="menu-title">
+                    <h4>apple Crisp</h4>
+                    <h4 class="price">R80.50</h4>
+                  </div>
+                  <div class="menu-text">Warm apple cinnamon filling topped with a crunchy oat crumble, vanilla ice cream and caramel sauce.</div>
+                </div>
+              </div>
+
+              <div class="menu-items col-lg-6 col-sm-12">
+                <img src="twin cannoli.jpg" alt="twin cannoli" class="photo">
+                <div class="menu-info">
+                  <div class="menu-title">
+                    <h4>Twin Cannoli</h4>
+                    <h4 class="price">R75.00</h4>
+                  </div>
+                  <div class="menu-text">Two crisp cannoli shells filled with our house made chocolate chip ricotta cannoli cream.
+                  </div>
+                </div>
+              </div>
+        </div>
+            <footer
+              class="title">
+              <h2>My Restaurant Menu</h2>
+            </footer>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telephone Link Example</title>
+</head>
+<body>
+    <h1>Contact Us</h1>
+    <!-- Clickable telephone link -->
+    <p>Call us at: <a href="tel:+27636287337">+27 63 628 7337</a></p>
+
+    <!-- Optional: Add a description -->
+    <p>If you're on a mobile device, click the number above to call us directly.</p>
+</body>
+</html>
